@@ -46,6 +46,9 @@ Open **Settings** (the gear icon in the top right), scroll down, and click **Oth
 | --- | --- |
 | ![Terminal probability setting off](screenshots/terminal-probability-off.png) | ![Terminal probability setting on](screenshots/terminal-probability-on.png) |
 
+## Poster
+<img src="screenshots/poster.jpg" alt="Project poster" width="900">
+
 ## Run it locally
 
 You only need Python 3. The `dev` branch already contains the built site in `docs/`.
